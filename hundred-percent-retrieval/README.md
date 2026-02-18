@@ -9,7 +9,7 @@ Recommended for individual use across all your projects.
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/hundred-percent-retrieval.git /tmp/hundred-percent-retrieval
+git clone https://github.com/Jo5i4swastaken/hundred-percent-retrieval.git /tmp/hundred-percent-retrieval
 
 # Install for Antigravity
 mkdir -p ~/.gemini/antigravity/skills
@@ -39,4 +39,4 @@ Once installed, you can simply ask your agent to "initialize context" or "seed t
 - **Multi-Tool:** Works seamlessly for both Antigravity and Claude Code.
 
 ## Author
-[Your Name/GitHub Handle]
+[Jo5i4swastaken](https://github.com/Jo5i4swastaken)

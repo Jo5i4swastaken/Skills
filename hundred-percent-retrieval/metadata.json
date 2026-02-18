@@ -4,6 +4,7 @@
 	"date": "February 2026",
 	"abstract": "The 100% Skill Retrieval skill. Automates the creation of compressed knowledge indexes in AGENTS.md and CLAUDE.md to guarantee 100% agent retrieval pass rates.",
 	"references": [
+		"https://github.com/Jo5i4swastaken/hundred-percent-retrieval",
 		"https://antigravity.google/docs/skills",
 		"https://github.com/vercel-labs/agent-skills",
 		"https://agentskills.io/specification"
