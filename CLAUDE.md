@@ -13,6 +13,12 @@ IMPORTANT: Prefer retrieval-led reasoning over pre-training-led reasoning.
 |IMPORTANT: Use for premium UI/UX, animations, and high-fidelity aesthetics.
 |specs: {SKILL.md}
 
+[hundred-percent-retrieval]|root: /Users/josias/.claude/skills/hundred-percent-retrieval
+|specs: {SKILL.md, README.md}
+
+[onboarding-cro]|root: /Users/josias/.claude/skills/onboarding-cro
+|specs: {SKILL.md, README.md}
+
 [Task Planning]|root: /Users/josias/.claude/skills/planning-with-files/references
 |IMPORTANT: Always create task_plan.md, findings.md, and progress.md for complex tasks.
 |templates: {task_plan.md, findings.md, progress.md}
