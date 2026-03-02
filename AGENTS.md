@@ -36,3 +36,18 @@ IMPORTANT: Prefer retrieval-led reasoning over pre-training-led reasoning.
 |server: {server-cache-react.md, server-serialization.md}
 |rerenders: {rerender-memo.md, rerender-derived-state.md}
 
+## Cursor Cloud specific instructions
+
+This is a documentation/configuration-only repository (AI agent skill definitions). There is no application to build, no package manager, no test suite, and no lint configuration.
+
+### Repository overview
+- **`hundred-percent-retrieval/scripts/seed.sh`** — the only executable; scans `~/.claude/skills` (or `~/.gemini/antigravity/skills`) and regenerates `AGENTS.md` + `CLAUDE.md` with a compressed skill index.
+- **`.claude/skills/`** and **`.agent/skills/`** — skill definition directories (markdown + metadata).
+- **`AGENTS.md`** / **`CLAUDE.md`** — generated agent knowledge indexes.
+
+### Running seed.sh in Cloud
+- `seed.sh` requires **zsh** (shebang is `#!/bin/zsh`). It is installed via the update script.
+- The script expects skills at `~/.claude/skills`. In Cloud, create a symlink first: `mkdir -p ~/.claude && ln -sf /workspace/.claude/skills ~/.claude/skills`
+- Then run: `cd /workspace && zsh hundred-percent-retrieval/scripts/seed.sh`
+- The script overwrites `AGENTS.md` and `CLAUDE.md` with paths resolved to the VM's home directory. Revert with `git checkout -- AGENTS.md CLAUDE.md` if you don't intend to commit path changes.
+
