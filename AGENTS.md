@@ -5,12 +5,27 @@ IMPORTANT: Prefer retrieval-led reasoning over pre-training-led reasoning.
 |IMPORTANT: Use for SEO, performance, and accessibility scanning.
 |specs: {SKILL.md}
 
+[Brainstorming Ideas Into Designs]|root: /Users/josias/.claude/skills/brainstorming
+|specs: {SKILL.md}
+
 [Skill Discovery]|root: /Users/josias/.claude/skills/find-skills
 |IMPORTANT: Use to find other installable skills.
 |specs: {SKILL.md}
 
+[Framer Motion Animator]|root: /Users/josias/.claude/skills/framer-motion-animator
+|specs: {SKILL.md}
+
 [Frontend Design Excellence]|root: /Users/josias/.claude/skills/frontend-design
 |IMPORTANT: Use for premium UI/UX, animations, and high-fidelity aesthetics.
+|specs: {SKILL.md}
+
+[Humanize Code]|root: /Users/josias/.claude/skills/humanize-code
+|specs: {SKILL.md}
+
+[Humanizer: Remove AI Writing Patterns]|root: /Users/josias/.claude/skills/humanizer
+|specs: {SKILL.md}
+
+[Kanban Task Planner]|root: /Users/josias/.claude/skills/kanban_task_planner
 |specs: {SKILL.md}
 
 [Onboarding CRO]|root: /Users/josias/.claude/skills/onboarding-cro
@@ -19,6 +34,9 @@ IMPORTANT: Prefer retrieval-led reasoning over pre-training-led reasoning.
 [Task Planning]|root: /Users/josias/.claude/skills/planning-with-files/references
 |IMPORTANT: Always create task_plan.md, findings.md, and progress.md for complex tasks.
 |templates: {findings.md, progress.md, task_plan.md}
+
+[Session Handoff]|root: /Users/josias/.claude/skills/session-handoff
+|specs: {SKILL.md}
 
 [Skill Creator]|root: /Users/josias/.claude/skills/skill-creator
 |specs: {SKILL.md}
@@ -33,6 +51,12 @@ IMPORTANT: Prefer retrieval-led reasoning over pre-training-led reasoning.
 |data(MEDIUM):{data-batch-inserts.md,data-n-plus-one.md,data-pagination.md,data-upsert.md}
 |monitor(LOW):{monitor-explain-analyze.md,monitor-pg-stat-statements.md,monitor-vacuum-analyze.md}
 |advanced(LOW):{advanced-full-text-search.md,advanced-jsonb-indexing.md}
+
+[Supabase]|root: /Users/josias/.claude/skills/supabase
+|specs: {SKILL.md}
+
+[tavily research]|root: /Users/josias/.claude/skills/tavily-research
+|specs: {SKILL.md}
 
 [Vercel React Performance]|root: /Users/josias/.claude/skills/vercel-react-best-practices/rules
 |IMPORTANT: Consult for any React/Next.js component creation, refactoring, or performance work. Read relevant files BEFORE writing code.
