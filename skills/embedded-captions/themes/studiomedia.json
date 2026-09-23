@@ -1,0 +1,43 @@
+{
+ "name": "studiomedia",
+ "voice": "StudioMedia house identity — anchor's quiet professional rail, retinted to the brand: pure-white verbatim rail in Roboto with brand-gold emphasis, and one climax that settles behind the subject under a drawn gold underline. Discipline IS the style.",
+ "when": "StudioMedia B2B talking-head, client explainers, founder pieces — anywhere every word must read and the frame must look like studiomediaagency.com.",
+ "register": "calm",
+ "fonts": {
+  "body": "Roboto",
+  "hero": "Roboto",
+  "tag": "Roboto"
+ },
+ "palette": {
+  "body": "#FFFFFF",
+  "accent": "#EDA63D",
+  "em": "#EDA63D"
+ },
+ "body": {
+  "paradigm": "rail",
+  "layer": "fg",
+  "fontPx": 46,
+  "bottomPx": 96,
+  "letterSpacing": "0.012em",
+  "entrance": "fade",
+  "exit": "fade",
+  "minorScale": 1.0,
+  "yield": {
+   "dim": 0.55,
+   "pre": 0.2,
+   "post": 0.9
+  }
+ },
+ "hero": {
+  "setpiece": "settle",
+  "layer": "bg",
+  "fontPx": 150,
+  "params": {}
+ },
+ "plate": {
+  "dim": 0.16,
+  "pushIn": 0.012,
+  "grain": 5
+ },
+ "linkages": []
+}
